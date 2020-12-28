@@ -25,6 +25,6 @@ Database Used MongoDB
 # Passenger Schema 
 | Properties      | Type   | additional detail|
 |-----------------|--------|------------------|
-| passenger       | String | required         |
+| passenger_name  | String | required         |
 | passenger_email | String | required         |
 
