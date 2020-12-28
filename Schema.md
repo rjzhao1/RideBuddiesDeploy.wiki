@@ -9,18 +9,18 @@ Database Used MongoDB
 | password   | String| required                  |
 
 # Rides Schema
-| Properties  | Type   |additional detail       |
-|-------------|--------|------------------------|
-| host_email  | String | required               |
-| seats       | Number | required               |
-| group_Name  | String | required               |
-| pickup      | String | required               |
-| lat         | Number | required               |
-| lng         | Number | required               |
-| location    | String | required               |
-| date        | Date   | required               |
-| time        | String | required               |
-| passenger   | Array  | stores passengerSchema |
+| Properties  | Type   |additional detail         |
+|-------------|--------|--------------------------|
+| host_email  | String | required                 |
+| seats       | Number | required                 |
+| group_Name  | String | required                 |
+| pickup      | String | required                 |
+| lat         | Number | required                 |
+| lng         | Number | required                 |
+| location    | String | required                 |
+| date        | Date   | required                 |
+| time        | String | required                 |
+| passenger   | Array  | Array of passengerSchema |
 
 # Passenger Schema 
 | Properties      | Type   | additional detail|
